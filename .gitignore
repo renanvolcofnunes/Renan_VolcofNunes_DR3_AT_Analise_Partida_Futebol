@@ -1,6 +1,13 @@
-﻿venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
 .env
 .streamlit/secrets.toml
 .vscode/
+.DS_Store
+
+docs/ALTERACOES.md
+docs/GUIA_TESTES.md
+docs/MATRIZ_RUBRICA.md
+docs/evidencias/
